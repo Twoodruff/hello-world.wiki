@@ -1,0 +1,1 @@
+Branches are used when a change needs to be made in the code. Create a personal branch to make changes, or create a branch for a specific feature change or upgrade. 
